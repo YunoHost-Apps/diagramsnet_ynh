@@ -5,7 +5,7 @@ name = "Diagrams.net"
 description.en = "Diagram software for making flowcharts, process diagrams, org charts"
 description.fr = "Application qui permet de faire des schémas et du dessin vectoriel"
 
-version = "33.0.7~ynh1"
+version = "33.0.9~ynh1"
 
 maintainers = [ ]
 
@@ -42,8 +42,8 @@ ram.runtime = "50M"
     default = "visitors"
 [resources]
         [resources.sources.main]
-        url = "https://github.com/jgraph/drawio/archive/refs/tags/v33.0.7.tar.gz"
-        sha256 = "9f98636ba46e79ccc91106ca81a35fcddcd8608f49d6b35d4f7e88f11668d7ca"
+        url = "https://github.com/jgraph/drawio/archive/refs/tags/v33.0.9.tar.gz"
+        sha256 = "21e68f4e4d480c6913541ca11021229d6647d9eb64cd18fb19e8e88b48e33b53"
         autoupdate.strategy = "latest_github_tag"
 
     [resources.system_user]
